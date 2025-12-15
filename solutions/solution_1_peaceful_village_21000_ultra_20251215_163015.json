@@ -1,0 +1,25 @@
+{
+  "antennas": [
+    {
+      "type": "Spot",
+      "x": 100,
+      "y": 0,
+      "buildings": [
+        0,
+        1,
+        2
+      ],
+      "cost": 15000
+    },
+    {
+      "type": "Nano",
+      "x": 350,
+      "y": 0,
+      "buildings": [
+        3,
+        4
+      ],
+      "cost": 6000
+    }
+  ]
+}
